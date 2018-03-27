@@ -23,6 +23,6 @@
 * As a Processing Archivist, I want to edit descriptive metadata for Collections and Folders.
 * As a Processing Archivist, I want DIP upload for unrestricted DIPs to happen automatically during Archivematica ingest (phase 2).
 
-**Administrator (Digital Archivist)**  
+**Digital Archivist (Administrator)**  
 * As the Digital Archivist/Administrator, I want to delete existing Collection and Folder records (cascading, so that linked Digital File and PREMIS information and DIPs are deleted as well).
 * As the Digital Archivist/Administator, I want to delete and edit user accounts.  
