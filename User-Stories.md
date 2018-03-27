@@ -10,6 +10,7 @@
 * As a researcher, I want to be able to search, sort, and browse on item-level Digital File metadata across all Collections with digital material available for research.  
 * As a researcher, I want to be able to use the interface in French or in English.  
 * As a researcher, I want to see an FAQ page explaining the interface and CCA's DIPs, regardless of whether I am logged in.
+* As a researcher, I want to see which Folders belong to particular Projects or Series (phase 2 - tagging).
 
 **Reference Librarian**  
 * As a Reference Librarian, I want to create an account for a researcher.  
@@ -22,6 +23,7 @@
 * As a Processing Archivist, I want to upload new Folders/DIPs.  
 * As a Processing Archivist, I want to edit descriptive metadata for Collections and Folders.
 * As a Processing Archivist, I want DIP upload for unrestricted DIPs to happen automatically during Archivematica ingest (phase 2).
+* As a Processing Archivist, I want to add Series or Project tags to a Folder (phase 2).
 
 **Digital Archivist (Administrator)**  
 * As the Digital Archivist/Administrator, I want to delete existing Collection and Folder records (cascading, so that linked Digital File and PREMIS information and DIPs are deleted as well).
