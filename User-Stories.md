@@ -5,7 +5,7 @@
 * As a researcher, I want to sort, search, and browse the Folders with digital material available for research within a Collection.  
 * As a researcher, I want to see descriptive metadata for each Folder.  
 * As a researcher, I want to sort, search, and browse the digital files within a Folder.  
-* As a researcher, I want to click through to a detailed page with technical metadata (including filepath, filename, checksum value, file format and version, and more detailed technical information) and PREMIS events listed for a Digital File.
+* As a researcher, I want to click through to a detailed page with technical metadata (including filepath, filename, last modified date, checksum value, file format and version, and more detailed technical information) and PREMIS events listed for a Digital File.
 * As a researcher, I want to be able to download a copy of the DIP from a Folder page to the local desktop of the CAD workstation, so that I can open the files in the appropriate software.  
 * As a researcher, I want to be able to search, sort, and browse on item-level Digital File metadata across all Collections with digital material available for research.  
 * As a researcher, I want to be able to use the interface in French or in English.  
