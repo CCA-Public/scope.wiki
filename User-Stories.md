@@ -14,7 +14,7 @@
 
 **Reference Librarian**  
 * As a Reference Librarian, I want to create an account for a researcher.  
-* As a Reference Librarian, I want to restrict access to the interface to authenticated users.  
+* As a Reference Librarian, I want to restrict access to the interface to authenticated users on appropriate locked-down workstations.  
 * As a Reference Librarian, I want to show researchers how to discover and get access to processed material from all archives with digital material on the CCA CAD workstation in the Study Room.  
 * As a Reference Librarian, I want to be able to quickly determine what digital material has been processed and is available for research.
 
