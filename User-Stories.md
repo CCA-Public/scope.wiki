@@ -9,7 +9,7 @@
 * As a researcher, I want to be able to download a copy of the DIP from a Folder page to the local desktop of the CAD workstation, so that I can open the files in the appropriate software.  
 * As a researcher, I want to be able to search, sort, and browse on item-level Digital File metadata across all Collections with digital material available for research.  
 * As a researcher, I want to be able to use the interface in French or in English.  
-* As a researcher, I want to see an FAQ page explaining the interface and CCA's DIPs, regardless of whether I am logged in.
+* As a researcher, I want to visit a FAQ page explaining the interface and CCA's DIPs to orient myself, regardless of whether I am logged in.
 * As a researcher, I want to see which Folders belong to particular Projects or Series (phase 2 - tagging).
 
 **Reference Librarian**  
