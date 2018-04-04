@@ -17,6 +17,7 @@
 * As a Reference Librarian, I want to restrict access to the interface to authenticated users on appropriate locked-down workstations.  
 * As a Reference Librarian, I want to show researchers how to discover and get access to processed material from all archives with digital material on the CCA CAD workstation in the Study Room.  
 * As a Reference Librarian, I want to be able to quickly determine what digital material has been processed and is available for research.
+* As a Reference Librarian, I want to export the tables (such as the Digital Files within a Folder, or within a particular Search result) as an Excel spreadsheet or PDF report to assist remote users in selecting files for remote reference image requests (phase 2).
 
 **Processing Archivist**  
 * As a Processing Archivist, I want to create new Collection descriptions.  
