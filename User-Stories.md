@@ -30,4 +30,5 @@
 * As the Digital Archivist/Administrator, I want to delete existing Collection and Folder records (cascading, so that linked Digital File and PREMIS information and DIPs are deleted as well).
 * As the Digital Archivist/Administator, I want to delete and edit user accounts.  
 * As the Digital Archivist/Administrator, I want to fix and rebuild the Elasticsearch index as necessary.  
+* As the Digital Archivist/Administrator, I want to edit the FAQ page (phase 2?).  
 * As the Digital Archivist/Administrator, I want to be able to generate reports on the digital archives from the Elasticsearch index (phase 2 - Kibana?).  
