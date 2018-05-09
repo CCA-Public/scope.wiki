@@ -38,7 +38,9 @@
 * As a researcher, I want to better understand a particular Digital File by reading detailed metadata extracted from the METS file amdSec.
 * As a researcher, I want to be able to determine the recorded checksum value for the Digital File so that I can verify that the file I am interacting with on the Study Room workstation is authentically what it purports to be.
 * As a researcher, I want to be able to see the list of PREMIS Events associated with the Digital File.
-Search
+
+### Search
+
 * As a researcher, I want to be able to keyword search across the following fields for all Digital Files in all Folders and Collections in the interface:
     * File path and name
     * File format
