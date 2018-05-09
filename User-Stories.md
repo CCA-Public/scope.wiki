@@ -58,7 +58,7 @@ Search
 
 * As a Processing Archivist, I want to create new Collection descriptions.
 * As a Processing Archivist, I want to create new Folders by uploading a DIP.
-* As a Processing Archivist, I want to edit descriptive metadata for Collections and Folders to add HTML formatting (e.g., adding <p> tags to multi-paragraph descriptions), correct errors, and/or update information.
+* As a Processing Archivist, I want to edit descriptive metadata for Collections and Folders to add HTML formatting (e.g. adding `<p>` tags to multi-paragraph descriptions), correct errors, and/or update information.
 
 ## Administrator (Digital Archivist)
 
